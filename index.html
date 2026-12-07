@@ -152,19 +152,6 @@
             opacity: 1;
             background-color: #C29B57;
         }
-
-        /* Session Card Radio CSS - 파티 (로즈/핑크) */
-        input[name="session"]:checked + .session-card.is-party {
-            border-color: #C86D6D;
-            background-color: rgba(200, 109, 109, 0.12);
-        }
-        input[name="session"]:checked + .session-card.is-party .radio-outer {
-            border-color: #C86D6D;
-        }
-        input[name="session"]:checked + .session-card.is-party .radio-inner {
-            opacity: 1;
-            background-color: #C86D6D;
-        }
     </style>
 </head>
 <body class="bg-orbe-bg flex justify-center w-full min-h-screen font-sans relative">
@@ -243,51 +230,41 @@
             </div>
         </section>
 
-        <!-- Live Applicant Status Section (12월 첫째 주 전체 행사) -->
+        <!-- Live Applicant Status Section (이번 주 일정) -->
         <section class="px-6 mb-16 reveal">
             <div class="bg-white rounded-[24px] shadow-[0_8px_30px_rgba(0,0,0,0.03)] border-t-[4px] border-t-orbe-gold p-6 relative overflow-hidden">
                 <div class="absolute right-[-15%] top-[-10%] w-48 h-48 bg-[#F4EFE6] rounded-full opacity-70"></div>
                 
                 <div class="flex items-baseline justify-between gap-2 mb-6 relative z-10">
-                    <h3 class="text-[1.1rem] font-bold text-orbe-text">실시간 신청 현황</h3>
+                    <h3 class="text-[1.1rem] font-bold text-orbe-text">이번 주 신청 현황</h3>
                     <span class="text-[0.72rem] font-normal text-orbe-text/50">3시간마다 업데이트</span>
                 </div>
                 
                 <div class="space-y-4 relative z-10">
-                    <!-- 12월 4일(금) 19시 소개팅 - 모집 종료 -->
-                    <div>
-                        <div class="flex items-center gap-2">
-                            <h4 class="text-[1rem] font-bold text-orbe-text/45 line-through decoration-orbe-text/30">12월 4일(금) 19시 소개팅</h4>
-                            <span class="bg-[#E5E5E5] text-[#777777] text-[0.65rem] px-2 py-0.5 rounded font-bold">모집 종료</span>
-                        </div>
-                    </div>
-                    <div class="w-full h-[1px] bg-orbe-gray/70"></div>
-
-                    <!-- 12월 6일(일) 14시 소개팅 - 모집 마감 -->
+                    <!-- 12월 12일(토) 14시 소개팅 -->
                     <div>
                         <div class="flex items-center gap-2 mb-1.5">
-                            <h4 class="text-[1rem] font-bold text-orbe-text">12월 6일(일) 14시 소개팅</h4>
-                            <span class="bg-[#2B2927] text-white text-[0.65rem] px-2 py-0.5 rounded font-bold">모집 마감</span>
+                            <h4 class="text-[1rem] font-bold text-orbe-text">12월 12일(토) 14시 소개팅</h4>
+                            <span class="bg-orbe-gold/15 text-orbe-gold text-[0.65rem] px-2 py-0.5 rounded font-bold">모집 중</span>
                         </div>
-                        <div class="flex items-center text-[0.9rem] font-bold text-orbe-text">
-                            <span>남 10/10명</span><span class="mx-2 text-orbe-gray font-light">|</span><span>여 10/10명</span>
-                        </div>
+                        <p class="text-[0.82rem] font-medium text-orbe-text/70">남성 90~97년생 <span class="mx-1.5 text-orbe-gray">|</span> 여성 92~98년생</p>
                     </div>
                     <div class="w-full h-[1px] bg-orbe-gray/70"></div>
 
-                    <!-- 12월 6일(일) 17시 소개팅 - 모집 종료 -->
+                    <!-- 12월 13일(일) 14시 소개팅 -->
                     <div>
-                        <div class="flex items-center gap-2">
-                            <h4 class="text-[1rem] font-bold text-orbe-text/45 line-through decoration-orbe-text/30">12월 6일(일) 17시 소개팅</h4>
-                            <span class="bg-[#E5E5E5] text-[#777777] text-[0.65rem] px-2 py-0.5 rounded font-bold">모집 종료</span>
+                        <div class="flex items-center gap-2 mb-1.5">
+                            <h4 class="text-[1rem] font-bold text-orbe-text">12월 13일(일) 14시 소개팅</h4>
+                            <span class="bg-orbe-gold/15 text-orbe-gold text-[0.65rem] px-2 py-0.5 rounded font-bold">모집 중</span>
                         </div>
+                        <p class="text-[0.82rem] font-medium text-orbe-text/70">남성 93~99년생 <span class="mx-1.5 text-orbe-gray">|</span> 여성 94~02년생</p>
                     </div>
                 </div>
                 
-                <!-- Lineup Preview -->
+                <!-- Lineup Preview (지난주 12/6 마감 회차 참고) -->
                 <div class="mt-8 pt-6 border-t border-orbe-gray/70 relative z-10">
                     <h4 class="text-[0.85rem] font-bold text-orbe-text mb-4 flex items-center gap-1.5">
-                        <span class="text-orbe-gold">✦</span> 이번주 확정된 주요 라인업 <span class="text-[0.7rem] font-normal text-[#999999] ml-1">(허위 기입 ❌)</span>
+                        <span class="text-orbe-gold">✦</span> 지난 회차(12/6 마감) 확정 라인업 <span class="text-[0.7rem] font-normal text-[#999999] ml-1">(허위 기입 ❌)</span>
                     </h4>
                     
                     <div class="border border-orbe-gray rounded-xl p-3 bg-white">
@@ -467,7 +444,7 @@
             <div class="text-center mb-10">
                 <h2 class="text-[0.7rem] font-arial tracking-[0.2em] text-orbe-gold mb-2 uppercase">Qualifications</h2>
                 <h3 class="text-xl font-bold text-orbe-text">참가 자격</h3>
-                <p class="text-sm text-orbe-text/60 mt-3 font-light">남녀 각각 14명 (총 28명 규모)</p>
+                <p class="text-sm text-orbe-text/60 mt-3 font-light">회차별 맞춤 연령대 진행 (남녀 1:1 성비)</p>
             </div>
 
             <div class="space-y-5">
@@ -477,7 +454,7 @@
                     <div class="flex items-center justify-between mb-4 relative z-10">
                         <div class="flex items-center gap-2">
                             <span class="text-xl">🤵‍♂️</span>
-                            <h4 class="font-bold text-[1.1rem] text-orbe-text">남성 <span class="text-sm font-normal text-orbe-text/60 ml-1">88년생 이하</span></h4>
+                            <h4 class="font-bold text-[1.1rem] text-orbe-text">남성 <span class="text-sm font-normal text-orbe-text/60 ml-1">토 90~97 / 일 93~99</span></h4>
                         </div>
                         <span class="text-[0.65rem] bg-orbe-gray px-2 py-1 rounded text-orbe-text/80 font-medium">명함/직업 인증 필수</span>
                     </div>
@@ -498,7 +475,7 @@
                     <div class="flex items-center justify-between mb-4 relative z-10">
                         <div class="flex items-center gap-2">
                             <span class="text-xl">👗</span>
-                            <h4 class="font-bold text-[1.1rem] text-orbe-text">여성 <span class="text-sm font-normal text-orbe-text/60 ml-1">연령대 맞춤 승인</span></h4>
+                            <h4 class="font-bold text-[1.1rem] text-orbe-text">여성 <span class="text-sm font-normal text-orbe-text/60 ml-1">토 92~98 / 일 94~02</span></h4>
                         </div>
                         <span class="text-[0.65rem] bg-orbe-gray px-2 py-1 rounded text-orbe-text/80 font-medium">직장인 인증 필수</span>
                     </div>
@@ -583,23 +560,19 @@
                         </div>
                         <div>
                             <p class="text-[0.75rem] text-orbe-gold font-arial tracking-wider mb-1.5 font-semibold">DATE & TIME</p>
-                            <p class="text-[1rem] font-bold text-orbe-text mb-3">매주 금, 토, 일요일 (원하는 회차 선택)</p>
+                            <p class="text-[1rem] font-bold text-orbe-text mb-3">매주 토, 일요일 14:00 ~ 16:00</p>
                             
                             <div class="space-y-1.5">
-                                <div class="flex items-center text-[0.9rem] font-light text-orbe-text/80">
-                                    <span class="font-medium text-orbe-text w-[4.5rem] shrink-0 whitespace-nowrap">평일 19시</span> 
-                                    <span>19:00 ~ 21:00</span>
+                                <div class="flex items-center text-[0.88rem] font-light text-orbe-text/80">
+                                    <span class="font-medium text-orbe-text w-[5.2rem] shrink-0 whitespace-nowrap">토요일 14시</span> 
+                                    <span>남 90~97년생 / 여 92~98년생</span>
                                 </div>
-                                <div class="flex items-center text-[0.9rem] font-light text-orbe-text/80">
-                                    <span class="font-medium text-orbe-text w-[4.5rem] shrink-0 whitespace-nowrap">주말 14시</span> 
-                                    <span>14:00 ~ 16:00</span>
-                                </div>
-                                <div class="flex items-center text-[0.9rem] font-light text-orbe-text/80">
-                                    <span class="font-medium text-orbe-text w-[4.5rem] shrink-0 whitespace-nowrap">주말 17시</span> 
-                                    <span>17:00 ~ 19:00</span>
+                                <div class="flex items-center text-[0.88rem] font-light text-orbe-text/80">
+                                    <span class="font-medium text-orbe-text w-[5.2rem] shrink-0 whitespace-nowrap">일요일 14시</span> 
+                                    <span>남 93~99년생 / 여 94~02년생</span>
                                 </div>
                             </div>
-                            <p class="text-[0.75rem] font-light text-orbe-text/50 mt-3">* 각 회차는 독립적으로 2시간 동안 진행됩니다. (일부 스페셜 일정 제외)</p>
+                            <p class="text-[0.75rem] font-light text-orbe-text/50 mt-3">* 12월 오픈 일정: 12/12(토), 12/13(일), 12/19(토), 12/20(일)</p>
                         </div>
                     </div>
 
@@ -643,29 +616,14 @@
                             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
                         </div>
                         <div class="w-full">
-                            <p class="text-[0.8rem] text-orbe-gold font-arial tracking-wider mb-2.5 font-bold">PRICE</p>
+                            <p class="text-[0.8rem] text-orbe-gold font-arial tracking-wider mb-2 font-bold">PRICE</p>
                             
-                            <!-- 소개팅 가격 -->
-                            <div class="mb-3">
-                                <span class="inline-block text-[0.65rem] font-bold text-[#9A7432] bg-[#F5ECD7] px-2 py-0.5 rounded mb-1.5">소개팅</span>
-                                <div class="flex items-baseline gap-1.5 mb-0.5 flex-wrap">
-                                    <span class="text-[1.45rem] font-bold text-[#333333] tracking-tight">남 34,000원</span>
-                                    <span class="text-[1.1rem] font-medium text-[#666666]">/</span>
-                                    <span class="text-[1.45rem] font-bold text-[#333333] tracking-tight">여 30,400원</span>
-                                </div>
-                                <p class="text-[0.85rem] text-[#999999] line-through decoration-[#999999]">남 40,000원 / 여 38,000원</p>
+                            <div class="flex items-baseline gap-1.5 mb-0.5 flex-wrap">
+                                <span class="text-[1.45rem] font-bold text-[#333333] tracking-tight">남 34,000원</span>
+                                <span class="text-[1.1rem] font-medium text-[#666666]">/</span>
+                                <span class="text-[1.45rem] font-bold text-[#333333] tracking-tight">여 30,400원</span>
                             </div>
-
-                            <!-- 파티 가격 (20% 할인) -->
-                            <div class="pt-3 border-t border-orbe-gray/70">
-                                <span class="inline-block text-[0.65rem] font-bold text-[#B84A4A] bg-[#FDE2E2] px-2 py-0.5 rounded mb-1.5">파티</span>
-                                <div class="flex items-baseline gap-1.5 mb-0.5 flex-wrap">
-                                    <span class="text-[1.45rem] font-bold text-[#333333] tracking-tight">남 41,600원</span>
-                                    <span class="text-[1.1rem] font-medium text-[#666666]">/</span>
-                                    <span class="text-[1.45rem] font-bold text-[#333333] tracking-tight">여 38,400원</span>
-                                </div>
-                                <p class="text-[0.85rem] text-[#999999] line-through decoration-[#999999]">남 52,000원 / 여 48,000원</p>
-                            </div>
+                            <p class="text-[0.85rem] text-[#999999] line-through decoration-[#999999]">남 40,000원 / 여 38,000원</p>
                             
                             <div class="bg-orbe-gold/10 rounded border border-orbe-gold/20 p-2.5 mt-3.5">
                                 <p class="text-[0.75rem] font-bold text-orbe-gold text-center">🎉 얼리버드 20% 할인 적용 중</p>
@@ -718,23 +676,16 @@
                                     <div class="text-[#1C7ED6]">토</div>
                                 </div>
                                 
-                                <!-- 날짜 그리드 -->
+                                <!-- 날짜 그리드 (12/12, 12/13, 12/19, 12/20 오픈) -->
                                 <div class="grid grid-cols-7 text-center text-[0.9rem] gap-y-3 font-bold">
                                     <div></div><div></div>
                                     <div class="text-[#D1D1D1] flex items-center justify-center h-10 font-medium">1</div>
                                     <div class="text-[#D1D1D1] flex items-center justify-center h-10 font-medium">2</div>
                                     <div class="text-[#D1D1D1] flex items-center justify-center h-10 font-medium">3</div>
-                                    
-                                    <!-- 4 (금) 모집 종료 - 선택 불가 -->
-                                    <div class="relative flex flex-col items-center justify-center h-10 cursor-not-allowed select-none">
-                                        <span class="text-[#B5B5B5] line-through decoration-[#B5B5B5] leading-none">4</span>
-                                        <span class="text-[0.55rem] font-bold text-[#888888] leading-none mt-0.5">종료</span>
-                                    </div>
-                                    
-                                    <!-- 5 (토) 일정 없음 -->
+                                    <div class="text-[#D1D1D1] flex items-center justify-center h-10 font-medium">4</div>
                                     <div class="text-[#D1D1D1] flex items-center justify-center h-10 font-medium">5</div>
                                     
-                                    <!-- 6 (일) 모집 마감 - 선택 불가 -->
+                                    <!-- 6 (일) 마감 - 선택 불가 -->
                                     <div class="relative flex flex-col items-center justify-center h-10 cursor-not-allowed select-none">
                                         <span class="text-[#B5B5B5] line-through decoration-[#B5B5B5] leading-none">6</span>
                                         <span class="text-[0.55rem] font-bold text-[#888888] leading-none mt-0.5">마감</span>
@@ -744,22 +695,17 @@
                                     <div class="text-[#D1D1D1] flex items-center justify-center h-10 font-medium">8</div>
                                     <div class="text-[#D1D1D1] flex items-center justify-center h-10 font-medium">9</div>
                                     <div class="text-[#D1D1D1] flex items-center justify-center h-10 font-medium">10</div>
+                                    <div class="text-[#D1D1D1] flex items-center justify-center h-10 font-medium">11</div>
                                     
-                                    <!-- 11 (금) -->
+                                    <!-- 12 (토) 14:00 -->
                                     <label class="flex items-center justify-center h-10 cursor-pointer">
-                                        <input type="radio" name="date" value="12월 11일(금)" data-type="eve-dating" class="peer sr-only" required>
-                                        <div class="w-10 h-10 rounded-full bg-[#FEF3C7] text-[#333333] hover:bg-orbe-gold/30 peer-checked:bg-orbe-gold peer-checked:text-white flex items-center justify-center transition-colors">11</div>
-                                    </label>
-                                    
-                                    <!-- 12 (토) -->
-                                    <label class="flex items-center justify-center h-10 cursor-pointer">
-                                        <input type="radio" name="date" value="12월 12일(토)" data-type="day-dating" class="peer sr-only">
+                                        <input type="radio" name="date" value="12월 12일(토)" data-type="sat-dating" class="peer sr-only" required>
                                         <div class="w-10 h-10 rounded-full bg-[#FEF3C7] text-[#333333] hover:bg-orbe-gold/30 peer-checked:bg-orbe-gold peer-checked:text-white flex items-center justify-center transition-colors">12</div>
                                     </label>
                                     
-                                    <!-- 13 (일) -->
+                                    <!-- 13 (일) 14:00 -->
                                     <label class="flex items-center justify-center h-10 cursor-pointer">
-                                        <input type="radio" name="date" value="12월 13일(일)" data-type="day-dating" class="peer sr-only">
+                                        <input type="radio" name="date" value="12월 13일(일)" data-type="sun-dating" class="peer sr-only">
                                         <div class="w-10 h-10 rounded-full bg-[#FEF3C7] text-[#E03131] hover:bg-orbe-gold/30 peer-checked:bg-orbe-gold peer-checked:text-white flex items-center justify-center transition-colors">13</div>
                                     </label>
                                     
@@ -767,62 +713,30 @@
                                     <div class="text-[#D1D1D1] flex items-center justify-center h-10 font-medium">15</div>
                                     <div class="text-[#D1D1D1] flex items-center justify-center h-10 font-medium">16</div>
                                     <div class="text-[#D1D1D1] flex items-center justify-center h-10 font-medium">17</div>
+                                    <div class="text-[#D1D1D1] flex items-center justify-center h-10 font-medium">18</div>
                                     
-                                    <!-- 18 (금) -->
+                                    <!-- 19 (토) 14:00 -->
                                     <label class="flex items-center justify-center h-10 cursor-pointer">
-                                        <input type="radio" name="date" value="12월 18일(금)" data-type="eve-dating" class="peer sr-only">
-                                        <div class="w-10 h-10 rounded-full bg-[#FEF3C7] text-[#333333] hover:bg-orbe-gold/30 peer-checked:bg-orbe-gold peer-checked:text-white flex items-center justify-center transition-colors">18</div>
-                                    </label>
-                                    
-                                    <!-- 19 (토) -->
-                                    <label class="flex items-center justify-center h-10 cursor-pointer">
-                                        <input type="radio" name="date" value="12월 19일(토)" data-type="special-19" class="peer sr-only">
+                                        <input type="radio" name="date" value="12월 19일(토)" data-type="sat-dating" class="peer sr-only">
                                         <div class="w-10 h-10 rounded-full bg-[#FEF3C7] text-[#333333] hover:bg-orbe-gold/30 peer-checked:bg-orbe-gold peer-checked:text-white flex items-center justify-center transition-colors">19</div>
                                     </label>
                                     
-                                    <!-- 20 (일) -->
+                                    <!-- 20 (일) 14:00 -->
                                     <label class="flex items-center justify-center h-10 cursor-pointer">
-                                        <input type="radio" name="date" value="12월 20일(일)" data-type="day-dating" class="peer sr-only">
+                                        <input type="radio" name="date" value="12월 20일(일)" data-type="sun-dating" class="peer sr-only">
                                         <div class="w-10 h-10 rounded-full bg-[#FEF3C7] text-[#E03131] hover:bg-orbe-gold/30 peer-checked:bg-orbe-gold peer-checked:text-white flex items-center justify-center transition-colors">20</div>
                                     </label>
                                     
                                     <div class="text-[#D1D1D1] flex items-center justify-center h-10 font-medium">21</div>
                                     <div class="text-[#D1D1D1] flex items-center justify-center h-10 font-medium">22</div>
                                     <div class="text-[#D1D1D1] flex items-center justify-center h-10 font-medium">23</div>
-                                    
-                                    <!-- 24 (목) -->
-                                    <label class="flex items-center justify-center h-10 cursor-pointer">
-                                        <input type="radio" name="date" value="12월 24일(목)" data-type="party" class="peer sr-only">
-                                        <div class="w-10 h-10 rounded-full bg-[#FEF3C7] text-[#333333] hover:bg-orbe-gold/30 peer-checked:bg-orbe-gold peer-checked:text-white flex items-center justify-center transition-colors">24</div>
-                                    </label>
-                                    
-                                    <!-- 25 (금) -->
-                                    <label class="flex items-center justify-center h-10 cursor-pointer">
-                                        <input type="radio" name="date" value="12월 25일(금)" data-type="day-dating" class="peer sr-only">
-                                        <div class="w-10 h-10 rounded-full bg-[#FEF3C7] text-[#333333] hover:bg-orbe-gold/30 peer-checked:bg-orbe-gold peer-checked:text-white flex items-center justify-center transition-colors">25</div>
-                                    </label>
-                                    
-                                    <!-- 26 (토) -->
-                                    <label class="flex items-center justify-center h-10 cursor-pointer">
-                                        <input type="radio" name="date" value="12월 26일(토)" data-type="party" class="peer sr-only">
-                                        <div class="w-10 h-10 rounded-full bg-[#FEF3C7] text-[#333333] hover:bg-orbe-gold/30 peer-checked:bg-orbe-gold peer-checked:text-white flex items-center justify-center transition-colors">26</div>
-                                    </label>
-                                    
-                                    <!-- 27 (일) -->
-                                    <label class="flex items-center justify-center h-10 cursor-pointer">
-                                        <input type="radio" name="date" value="12월 27일(일)" data-type="day-dating" class="peer sr-only">
-                                        <div class="w-10 h-10 rounded-full bg-[#FEF3C7] text-[#E03131] hover:bg-orbe-gold/30 peer-checked:bg-orbe-gold peer-checked:text-white flex items-center justify-center transition-colors">27</div>
-                                    </label>
-                                    
+                                    <div class="text-[#D1D1D1] flex items-center justify-center h-10 font-medium">24</div>
+                                    <div class="text-[#D1D1D1] flex items-center justify-center h-10 font-medium">25</div>
+                                    <div class="text-[#D1D1D1] flex items-center justify-center h-10 font-medium">26</div>
+                                    <div class="text-[#D1D1D1] flex items-center justify-center h-10 font-medium">27</div>
                                     <div class="text-[#D1D1D1] flex items-center justify-center h-10 font-medium">28</div>
                                     <div class="text-[#D1D1D1] flex items-center justify-center h-10 font-medium">29</div>
-                                    
-                                    <!-- 30 (수) -->
-                                    <label class="flex items-center justify-center h-10 cursor-pointer">
-                                        <input type="radio" name="date" value="12월 30일(수)" data-type="eve-dating" class="peer sr-only">
-                                        <div class="w-10 h-10 rounded-full bg-[#FEF3C7] text-[#333333] hover:bg-orbe-gold/30 peer-checked:bg-orbe-gold peer-checked:text-white flex items-center justify-center transition-colors">30</div>
-                                    </label>
-                                    
+                                    <div class="text-[#D1D1D1] flex items-center justify-center h-10 font-medium">30</div>
                                     <div class="text-[#D1D1D1] flex items-center justify-center h-10 font-medium">31</div>
                                 </div>
                             </div>
@@ -836,7 +750,7 @@
                         <!-- 회차 선택 영역 (날짜 터치 시에만 표시) -->
                         <div id="session-options-container" class="space-y-3">
                             <p class="text-center text-[0.8rem] text-orbe-text/50 py-3 bg-orbe-bg/70 rounded-xl border border-dashed border-orbe-gray">
-                                원하시는 날짜를 터치하면 신청 가능한 회차가 표시됩니다.
+                                원하시는 날짜를 터치하면 신청 가능한 회차와 연령대가 표시됩니다.
                             </p>
                         </div>
                     </div>
@@ -883,8 +797,8 @@
                     <!-- 출생년도 -->
                     <div>
                         <label class="block text-sm font-bold text-orbe-text mb-1">출생년도</label>
-                        <p class="text-[0.75rem] text-orbe-text/60 mb-2 break-keep">89-07년생까지 신청 가능합니다.<br>(파티 당일 신분증을 꼭 지참해 주세요!)</p>
-                        <input type="text" name="birth" required class="w-full bg-orbe-bg border border-orbe-gray rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-orbe-gold transition-colors" placeholder="ex) 1993">
+                        <p class="text-[0.75rem] text-orbe-text/60 mb-2 break-keep">회차별 모집 연령대 확인 후 신청해 주세요.<br>(모임 당일 신분증을 꼭 지참해 주세요!)</p>
+                        <input type="text" name="birth" required class="w-full bg-orbe-bg border border-orbe-gray rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-orbe-gold transition-colors" placeholder="ex) 1995">
                     </div>
 
                     <!-- 직업 -->
@@ -936,7 +850,7 @@
                         <div class="bg-white border border-orbe-gray rounded-lg p-5 h-64 overflow-y-auto text-[0.8rem] text-orbe-text/80 space-y-5 mb-3 hide-scrollbar leading-relaxed shadow-inner">
                             <div>
                                 <p class="font-bold text-orbe-text mb-1">1. 본인 확인 및 입장 안내 (신분증 필수)</p>
-                                <p class="text-[0.75rem]">현장에서 신분증 본인 확인이 진행되며, 신청 정보와 다를 경우 귀가 조치됩니다.<br>※ 해당 사유로 환불 불가합니다.<br>※ 모바일 신분증 가능 / 신분증 캡쳐 사진 사용 불가 / 1, 2차 모두 양도불가하며 적발시 파티 참여 불가합니다.</p>
+                                <p class="text-[0.75rem]">현장에서 신분증 본인 확인이 진행되며, 신청 정보와 다를 경우 귀가 조치됩니다.<br>※ 해당 사유로 환불 불가합니다.<br>※ 모바일 신분증 가능 / 신분증 캡쳐 사진 사용 불가 / 양도 불가하며 적발 시 모임 참여 불가합니다.</p>
                             </div>
                             <div>
                                 <p class="font-bold text-orbe-text mb-1">2. 환불 및 일정 변경 안내</p>
@@ -955,8 +869,8 @@
                                 <p class="text-[0.75rem]">수집된 개인정보는 행사 운영 목적 외에는 제공 및 공유되지 않으며 개인정보보호법에 따라 안전하게 관리됩니다.</p>
                             </div>
                             <div>
-                                <p class="font-bold text-orbe-text mb-1">6. 좋은 파티를 만들기 위한 약속</p>
-                                <p class="text-[0.75rem]">- 과도한 음주, 타인에게 불쾌감을 주는 행동, 파티 분위기를 심하게 저해하는 경우 경고 후 강제 귀가 조치될 수 있으며 해당 사유는 환불 대상에 포함되지 않습니다. 또한 공간 및 물품 파손 시 배상의 책임이 발생할 수 있습니다.</p>
+                                <p class="font-bold text-orbe-text mb-1">6. 좋은 모임을 만들기 위한 약속</p>
+                                <p class="text-[0.75rem]">- 과도한 음주, 타인에게 불쾌감을 주는 행동, 모임 분위기를 심하게 저해하는 경우 경고 후 강제 귀가 조치될 수 있으며 해당 사유는 환불 대상에 포함되지 않습니다. 또한 공간 및 물품 파손 시 배상의 책임이 발생할 수 있습니다.</p>
                             </div>
                         </div>
 
@@ -1097,22 +1011,21 @@
             }, 300);
         }
 
-        // 4. Calendar Date <-> Session Dynamic Render Logic (소개팅 vs 파티 색상·가격·마감 구분)
+        // 4. Calendar Date <-> Session Dynamic Render Logic (토/일 연령대별 소개팅)
         const sessionOptionsByType = {
-            'eve-dating': [
-                { label: '소개팅 19시 (19:00 ~ 21:00)', value: '소개팅 19시 (19:00~21:00)', kind: 'dating' }
+            'sat-dating': [
+                {
+                    label: '소개팅 14시 (14:00 ~ 16:00)',
+                    value: '소개팅 14시 (14:00~16:00)',
+                    age: '남 90~97년생 / 여 92~98년생'
+                }
             ],
-            'day-dating': [
-                { label: '소개팅 14시 (14:00 ~ 16:00)', value: '소개팅 14시 (14:00~16:00)', kind: 'dating' },
-                { label: '소개팅 17시 (17:00 ~ 19:00)', value: '소개팅 17시 (17:00~19:00)', kind: 'dating' }
-            ],
-            'special-19': [
-                { label: '소개팅 13시 (13:00 ~ 15:00)', value: '소개팅 13시 (13:00~15:00)', kind: 'dating' },
-                { label: '소개팅 16시 (16:00 ~ 18:00)', value: '소개팅 16시 (16:00~18:00)', kind: 'dating' },
-                { label: '파티 19시 (19:00 ~ 21:00)', value: '파티 19시 (19:00~21:00)', kind: 'party' }
-            ],
-            'party': [
-                { label: '파티 19시 (19:00 ~ 21:00)', value: '파티 19시 (19:00~21:00)', kind: 'party' }
+            'sun-dating': [
+                {
+                    label: '소개팅 14시 (14:00 ~ 16:00)',
+                    value: '소개팅 14시 (14:00~16:00)',
+                    age: '남 93~99년생 / 여 94~02년생'
+                }
             ]
         };
 
@@ -1121,7 +1034,7 @@
 
         const defaultSessionPlaceholder = `
             <p class="text-center text-[0.8rem] text-orbe-text/50 py-3 bg-orbe-bg/70 rounded-xl border border-dashed border-orbe-gray">
-                원하시는 날짜를 터치하면 신청 가능한 회차가 표시됩니다.
+                원하시는 날짜를 터치하면 신청 가능한 회차와 연령대가 표시됩니다.
             </p>
         `;
 
@@ -1131,58 +1044,26 @@
                 sessionContainer.innerHTML = defaultSessionPlaceholder;
                 return;
             }
-            const firstAvailableIdx = options.findIndex(o => !o.closed);
 
-            sessionContainer.innerHTML = options.map((opt, idx) => {
-                if (opt.closed) {
-                    return `
-                        <div class="block relative cursor-not-allowed select-none opacity-60">
-                            <input type="radio" name="session" value="${opt.value}" data-kind="${opt.kind}" class="sr-only" disabled>
-                            <div class="session-card flex items-center justify-between gap-2 p-4 rounded-[16px] border border-[#E5E5E5] bg-[#F5F5F5]">
-                                <div class="min-w-0">
-                                    <p class="text-[0.95rem] font-bold text-[#888888] flex items-center gap-1.5 flex-nowrap">
-                                        <span class="inline-block text-[0.65rem] font-bold text-[#777777] bg-[#E2E2E2] px-2 py-0.5 rounded whitespace-nowrap shrink-0">모집 종료</span>
-                                        <span class="whitespace-nowrap line-through decoration-[#999999]">${opt.label}</span>
-                                    </p>
-                                </div>
-                                <div class="w-6 h-6 rounded-full border border-[#DCDCDC] bg-[#EEEEEE] shrink-0"></div>
-                            </div>
+            sessionContainer.innerHTML = options.map((opt, idx) => `
+                <label class="cursor-pointer block relative">
+                    <input type="radio" name="session" value="${opt.value}" class="sr-only" ${idx === 0 ? 'checked' : ''} required>
+                    <div class="session-card is-dating flex items-center justify-between gap-2 p-4 rounded-[16px] border border-orbe-gray bg-[#FAF9F6] transition-colors">
+                        <div class="min-w-0">
+                            <p class="text-[0.95rem] font-bold text-orbe-text mb-1 flex items-center gap-1.5 flex-nowrap">
+                                <span class="inline-block text-[0.65rem] font-bold text-[#9A7432] bg-[#F5ECD7] px-2 py-0.5 rounded whitespace-nowrap shrink-0">소개팅</span>
+                                <span class="whitespace-nowrap">${opt.label}</span>
+                            </p>
+                            <p class="text-[0.78rem] text-orbe-gold font-semibold mb-1">${opt.age}</p>
+                            <p class="text-[0.82rem] text-[#666666] font-medium">남 34,000원 / 여 30,400원</p>
+                            <p class="text-[0.72rem] text-[#999999] line-through mt-0.5">남 40,000원 / 여 38,000원</p>
                         </div>
-                    `;
-                }
-
-                const isParty = opt.kind === 'party';
-                const cardStyle = isParty
-                    ? 'is-party bg-[#FDF5F5] border-[#F0D4D4]'
-                    : 'is-dating bg-[#FAF9F6] border-orbe-gray';
-                const badgeHtml = isParty
-                    ? '<span class="inline-block text-[0.65rem] font-bold text-[#B84A4A] bg-[#FDE2E2] px-2 py-0.5 rounded whitespace-nowrap shrink-0">파티</span>'
-                    : '<span class="inline-block text-[0.65rem] font-bold text-[#9A7432] bg-[#F5ECD7] px-2 py-0.5 rounded whitespace-nowrap shrink-0">소개팅</span>';
-                const discountedPrice = isParty
-                    ? '남 41,600원 / 여 38,400원'
-                    : '남 34,000원 / 여 30,400원';
-                const originalPrice = isParty
-                    ? '남 52,000원 / 여 48,000원'
-                    : '남 40,000원 / 여 38,000원';
-
-                return `
-                    <label class="cursor-pointer block relative">
-                        <input type="radio" name="session" value="${opt.value}" data-kind="${opt.kind}" class="sr-only" ${idx === firstAvailableIdx ? 'checked' : ''} required>
-                        <div class="session-card flex items-center justify-between gap-2 p-4 rounded-[16px] border transition-colors ${cardStyle}">
-                            <div class="min-w-0">
-                                <p class="text-[0.95rem] font-bold text-orbe-text mb-1.5 flex items-center gap-1.5 flex-nowrap">
-                                    ${badgeHtml}<span class="whitespace-nowrap">${opt.label}</span>
-                                </p>
-                                <p class="text-[0.82rem] text-[#666666] font-medium">${discountedPrice}</p>
-                                <p class="text-[0.72rem] text-[#999999] line-through mt-0.5">${originalPrice}</p>
-                            </div>
-                            <div class="radio-outer w-6 h-6 rounded-full border border-orbe-gray bg-white relative transition-colors shrink-0">
-                                <div class="radio-inner absolute inset-[4px] rounded-full opacity-0 transition-opacity"></div>
-                            </div>
+                        <div class="radio-outer w-6 h-6 rounded-full border border-orbe-gray bg-white relative transition-colors shrink-0">
+                            <div class="radio-inner absolute inset-[4px] rounded-full opacity-0 transition-opacity"></div>
                         </div>
-                    </label>
-                `;
-            }).join('');
+                    </div>
+                </label>
+            `).join('');
         }
 
         dateRadios.forEach(radio => {
@@ -1191,18 +1072,11 @@
             });
         });
 
-        // 5. Dynamic Pricing based on Session Kind & Gender
+        // 5. Dynamic Pricing based on Gender (소개팅 단일)
         function getCalculatedPrice() {
-            const selectedSession = document.querySelector('input[name="session"]:checked');
             const selectedGender = document.querySelector('input[name="gender"]:checked');
-            const isParty = selectedSession && selectedSession.dataset.kind === 'party';
             const isFemale = selectedGender && selectedGender.value === '여성';
-
-            if (isParty) {
-                return isFemale ? "38,400" : "41,600";
-            } else {
-                return isFemale ? "30,400" : "34,000";
-            }
+            return isFemale ? "30,400" : "34,000";
         }
 
         // 6. Payment Modal Logic & Copy Function
