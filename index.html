@@ -133,7 +133,7 @@
             display: flex;
             flex-direction: column;
             gap: 10px;
-            animation: rolling 40s linear infinite;
+            animation: rolling 20s linear infinite;
         }
         .rolling-list:hover {
             animation-play-state: paused;
@@ -230,41 +230,62 @@
             </div>
         </section>
 
-        <!-- Live Applicant Status Section (이번 주 일정) -->
+        <!-- Live Applicant Status Section -->
         <section class="px-6 mb-16 reveal">
             <div class="bg-white rounded-[24px] shadow-[0_8px_30px_rgba(0,0,0,0.03)] border-t-[4px] border-t-orbe-gold p-6 relative overflow-hidden">
                 <div class="absolute right-[-15%] top-[-10%] w-48 h-48 bg-[#F4EFE6] rounded-full opacity-70"></div>
                 
                 <div class="flex items-baseline justify-between gap-2 mb-6 relative z-10">
-                    <h3 class="text-[1.1rem] font-bold text-orbe-text">이번 주 신청 현황</h3>
+                    <h3 class="text-[1.1rem] font-bold text-orbe-text">실시간 신청 현황</h3>
                     <span class="text-[0.72rem] font-normal text-orbe-text/50">3시간마다 업데이트</span>
                 </div>
                 
                 <div class="space-y-4 relative z-10">
-                    <!-- 12월 12일(토) 14시 소개팅 -->
+                    <!-- 12월 12일(토) 14시 소개팅 - 모집 마감 -->
                     <div>
-                        <div class="flex items-center gap-2 mb-1.5">
-                            <h4 class="text-[1rem] font-bold text-orbe-text">12월 12일(토) 14시 소개팅</h4>
-                            <span class="bg-orbe-gold/15 text-orbe-gold text-[0.65rem] px-2 py-0.5 rounded font-bold">모집 중</span>
+                        <div class="flex items-center gap-2">
+                            <h4 class="text-[1rem] font-bold text-orbe-text/45 line-through decoration-orbe-text/30">12월 12일(토) 14시 소개팅</h4>
+                            <span class="bg-[#2B2927] text-white text-[0.65rem] px-2 py-0.5 rounded font-bold">모집 마감</span>
                         </div>
-                        <p class="text-[0.82rem] font-medium text-orbe-text/70">남성 90~97년생 <span class="mx-1.5 text-orbe-gray">|</span> 여성 92~98년생</p>
                     </div>
                     <div class="w-full h-[1px] bg-orbe-gray/70"></div>
 
-                    <!-- 12월 13일(일) 14시 소개팅 -->
+                    <!-- 12월 13일(일) 14시 소개팅 - 모집 마감 -->
+                    <div>
+                        <div class="flex items-center gap-2">
+                            <h4 class="text-[1rem] font-bold text-orbe-text/45 line-through decoration-orbe-text/30">12월 13일(일) 14시 소개팅</h4>
+                            <span class="bg-[#2B2927] text-white text-[0.65rem] px-2 py-0.5 rounded font-bold">모집 마감</span>
+                        </div>
+                    </div>
+                    <div class="w-full h-[1px] bg-orbe-gray/70"></div>
+
+                    <!-- 12월 19일(토) 14시 소개팅 -->
                     <div>
                         <div class="flex items-center gap-2 mb-1.5">
-                            <h4 class="text-[1rem] font-bold text-orbe-text">12월 13일(일) 14시 소개팅</h4>
+                            <h4 class="text-[1rem] font-bold text-orbe-text">12월 19일(토) 14시 소개팅</h4>
+                            <span class="bg-orbe-gold/15 text-orbe-gold text-[0.65rem] px-2 py-0.5 rounded font-bold">신청 가능</span>
+                        </div>
+                        <div class="flex items-center text-[0.9rem] font-bold text-orbe-text mb-1">
+                            <span>남 4/12명</span><span class="mx-2 text-orbe-gray font-light">|</span><span>여 6/12명</span>
+                        </div>
+                        <p class="text-[0.8rem] font-medium text-orbe-text/60">남성 90~97년생 <span class="mx-1.5 text-orbe-gray">|</span> 여성 92~98년생</p>
+                    </div>
+                    <div class="w-full h-[1px] bg-orbe-gray/70"></div>
+
+                    <!-- 12월 27일(일) 14시 소개팅 -->
+                    <div>
+                        <div class="flex items-center gap-2 mb-1.5">
+                            <h4 class="text-[1rem] font-bold text-orbe-text">12월 27일(일) 14시 소개팅</h4>
                             <span class="bg-orbe-gold/15 text-orbe-gold text-[0.65rem] px-2 py-0.5 rounded font-bold">모집 중</span>
                         </div>
-                        <p class="text-[0.82rem] font-medium text-orbe-text/70">남성 93~99년생 <span class="mx-1.5 text-orbe-gray">|</span> 여성 94~02년생</p>
+                        <p class="text-[0.8rem] font-medium text-orbe-text/60">남성 93~99년생 <span class="mx-1.5 text-orbe-gray">|</span> 여성 94~02년생</p>
                     </div>
                 </div>
                 
-                <!-- Lineup Preview (지난주 12/6 마감 회차 참고) -->
+                <!-- Lineup Preview (12월 19일 확정 라인업) -->
                 <div class="mt-8 pt-6 border-t border-orbe-gray/70 relative z-10">
                     <h4 class="text-[0.85rem] font-bold text-orbe-text mb-4 flex items-center gap-1.5">
-                        <span class="text-orbe-gold">✦</span> 지난 회차(12/6 마감) 확정 라인업 <span class="text-[0.7rem] font-normal text-[#999999] ml-1">(허위 기입 ❌)</span>
+                        <span class="text-orbe-gold">✦</span> 12/19(토) 확정된 주요 라인업 <span class="text-[0.7rem] font-normal text-[#999999] ml-1">(허위 기입 ❌)</span>
                     </h4>
                     
                     <div class="border border-orbe-gray rounded-xl p-3 bg-white">
@@ -273,164 +294,84 @@
                                 <!-- Group 1 -->
                                 <div class="bg-white rounded-lg p-3 text-[0.75rem] font-medium text-orbe-text/80 flex items-center gap-3 shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-orbe-gray/50">
                                     <span class="bg-[#F5F5F5] text-[#666] px-2 py-1 rounded text-[0.7rem] font-bold whitespace-nowrap">남성 1</span> 
-                                    <span class="truncate">95년생 · 대기업 · 자기관리</span>
+                                    <span class="truncate">92년생 · 금융공기업 · 운동 좋아하는</span>
                                 </div>
                                 <div class="bg-white rounded-lg p-3 text-[0.75rem] font-medium text-orbe-text/80 flex items-center gap-3 shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-orbe-gray/50">
                                     <span class="bg-[#F5F5F5] text-[#666] px-2 py-1 rounded text-[0.7rem] font-bold whitespace-nowrap">남성 2</span> 
-                                    <span class="truncate">93년생 · 외국계기업 · 긍정적, 차분한</span>
+                                    <span class="truncate">91년생 · 중견기업 · 보조개</span>
                                 </div>
                                 <div class="bg-white rounded-lg p-3 text-[0.75rem] font-medium text-orbe-text/80 flex items-center gap-3 shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-orbe-gray/50">
                                     <span class="bg-[#F5F5F5] text-[#666] px-2 py-1 rounded text-[0.7rem] font-bold whitespace-nowrap">남성 3</span> 
-                                    <span class="truncate">88년생 · 법률사무소 · 유머러스한, 운동해요</span>
+                                    <span class="truncate">90년생 · 외국계 · 다정한</span>
                                 </div>
                                 <div class="bg-white rounded-lg p-3 text-[0.75rem] font-medium text-orbe-text/80 flex items-center gap-3 shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-orbe-gray/50">
                                     <span class="bg-[#F5F5F5] text-[#666] px-2 py-1 rounded text-[0.7rem] font-bold whitespace-nowrap">남성 4</span> 
-                                    <span class="truncate">93년생 · 외국계기업 · 두부상</span>
-                                </div>
-                                <div class="bg-white rounded-lg p-3 text-[0.75rem] font-medium text-orbe-text/80 flex items-center gap-3 shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-orbe-gray/50">
-                                    <span class="bg-[#F5F5F5] text-[#666] px-2 py-1 rounded text-[0.7rem] font-bold whitespace-nowrap">남성 5</span> 
-                                    <span class="truncate">95년생 · 대기업 · 운동해요, 차분한</span>
-                                </div>
-                                <div class="bg-white rounded-lg p-3 text-[0.75rem] font-medium text-orbe-text/80 flex items-center gap-3 shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-orbe-gray/50">
-                                    <span class="bg-[#F5F5F5] text-[#666] px-2 py-1 rounded text-[0.7rem] font-bold whitespace-nowrap">남성 6</span> 
-                                    <span class="truncate">90년생 · 대기업 · 밝은, 긍정적</span>
-                                </div>
-                                <div class="bg-white rounded-lg p-3 text-[0.75rem] font-medium text-orbe-text/80 flex items-center gap-3 shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-orbe-gray/50">
-                                    <span class="bg-[#F5F5F5] text-[#666] px-2 py-1 rounded text-[0.7rem] font-bold whitespace-nowrap">남성 7</span> 
-                                    <span class="truncate">89년생 · 사업가 · 외국어 유창</span>
-                                </div>
-                                <div class="bg-white rounded-lg p-3 text-[0.75rem] font-medium text-orbe-text/80 flex items-center gap-3 shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-orbe-gray/50">
-                                    <span class="bg-[#F5F5F5] text-[#666] px-2 py-1 rounded text-[0.7rem] font-bold whitespace-nowrap">남성 8</span> 
-                                    <span class="truncate">89년생 · 대기업 · 매너있는, 다정한</span>
-                                </div>
-                                <div class="bg-white rounded-lg p-3 text-[0.75rem] font-medium text-orbe-text/80 flex items-center gap-3 shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-orbe-gray/50">
-                                    <span class="bg-[#F5F5F5] text-[#666] px-2 py-1 rounded text-[0.7rem] font-bold whitespace-nowrap">남성 9</span> 
-                                    <span class="truncate">89년생 · 대기업 · 유쾌한</span>
-                                </div>
-                                <div class="bg-white rounded-lg p-3 text-[0.75rem] font-medium text-orbe-text/80 flex items-center gap-3 shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-orbe-gray/50">
-                                    <span class="bg-[#F5F5F5] text-[#666] px-2 py-1 rounded text-[0.7rem] font-bold whitespace-nowrap">남성 10</span> 
-                                    <span class="truncate">98년생 · 중견기업 · 매력있는</span>
+                                    <span class="truncate">93년생 · 대기업 · 자기관리, 섬세한</span>
                                 </div>
                                 <div class="bg-white rounded-lg p-3 text-[0.75rem] font-medium text-orbe-text/80 flex items-center gap-3 shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-orbe-gray/50">
                                     <span class="bg-[#F5F5F5] text-[#666] px-2 py-1 rounded text-[0.7rem] font-bold whitespace-nowrap">여성 1</span> 
-                                    <span class="truncate">97년생 · 공무원 · 에너지있는, 활발한</span>
+                                    <span class="truncate">94년생 · 강사 · 솔직한</span>
                                 </div>
                                 <div class="bg-white rounded-lg p-3 text-[0.75rem] font-medium text-orbe-text/80 flex items-center gap-3 shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-orbe-gray/50">
                                     <span class="bg-[#F5F5F5] text-[#666] px-2 py-1 rounded text-[0.7rem] font-bold whitespace-nowrap">여성 2</span> 
-                                    <span class="truncate">98년생 · 외국계기업 · 애교많은, 귀여운</span>
+                                    <span class="truncate">98년생 · 대기업 · 자기관리</span>
                                 </div>
                                 <div class="bg-white rounded-lg p-3 text-[0.75rem] font-medium text-orbe-text/80 flex items-center gap-3 shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-orbe-gray/50">
                                     <span class="bg-[#F5F5F5] text-[#666] px-2 py-1 rounded text-[0.7rem] font-bold whitespace-nowrap">여성 3</span> 
-                                    <span class="truncate">98년생 · 공기업 · 피부 하얀, 밝은 성격</span>
+                                    <span class="truncate">97년생 · 교육업 · 귀여운, 애교많은</span>
                                 </div>
                                 <div class="bg-white rounded-lg p-3 text-[0.75rem] font-medium text-orbe-text/80 flex items-center gap-3 shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-orbe-gray/50">
                                     <span class="bg-[#F5F5F5] text-[#666] px-2 py-1 rounded text-[0.7rem] font-bold whitespace-nowrap">여성 4</span> 
-                                    <span class="truncate">93년생 · 공무원 · 자기관리</span>
+                                    <span class="truncate">95년생 · 강사 · 자기관리, 운동 좋아하는</span>
                                 </div>
                                 <div class="bg-white rounded-lg p-3 text-[0.75rem] font-medium text-orbe-text/80 flex items-center gap-3 shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-orbe-gray/50">
                                     <span class="bg-[#F5F5F5] text-[#666] px-2 py-1 rounded text-[0.7rem] font-bold whitespace-nowrap">여성 5</span> 
-                                    <span class="truncate">94년생 · 의료계 · 자기관리, 밝은</span>
+                                    <span class="truncate">97년생 · 대기업 · 사랑스러운, 활발한</span>
                                 </div>
                                 <div class="bg-white rounded-lg p-3 text-[0.75rem] font-medium text-orbe-text/80 flex items-center gap-3 shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-orbe-gray/50">
                                     <span class="bg-[#F5F5F5] text-[#666] px-2 py-1 rounded text-[0.7rem] font-bold whitespace-nowrap">여성 6</span> 
-                                    <span class="truncate">97년생 · 대기업 · 잘 웃는</span>
-                                </div>
-                                <div class="bg-white rounded-lg p-3 text-[0.75rem] font-medium text-orbe-text/80 flex items-center gap-3 shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-orbe-gray/50">
-                                    <span class="bg-[#F5F5F5] text-[#666] px-2 py-1 rounded text-[0.7rem] font-bold whitespace-nowrap">여성 7</span> 
-                                    <span class="truncate">96년생 · 대기업 · 밝은</span>
-                                </div>
-                                <div class="bg-white rounded-lg p-3 text-[0.75rem] font-medium text-orbe-text/80 flex items-center gap-3 shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-orbe-gray/50">
-                                    <span class="bg-[#F5F5F5] text-[#666] px-2 py-1 rounded text-[0.7rem] font-bold whitespace-nowrap">여성 8</span> 
-                                    <span class="truncate">92년생 · 금융공기업 · 자기관리, 긍정적</span>
-                                </div>
-                                <div class="bg-white rounded-lg p-3 text-[0.75rem] font-medium text-orbe-text/80 flex items-center gap-3 shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-orbe-gray/50">
-                                    <span class="bg-[#F5F5F5] text-[#666] px-2 py-1 rounded text-[0.7rem] font-bold whitespace-nowrap">여성 9</span> 
-                                    <span class="truncate">97년생 · 대기업 · 밝은, 긍정적인</span>
-                                </div>
-                                <div class="bg-white rounded-lg p-3 text-[0.75rem] font-medium text-orbe-text/80 flex items-center gap-3 shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-orbe-gray/50">
-                                    <span class="bg-[#F5F5F5] text-[#666] px-2 py-1 rounded text-[0.7rem] font-bold whitespace-nowrap">여성 10</span> 
-                                    <span class="truncate">97년생 · 뷰티업계 · 차분한, 배려심있는</span>
+                                    <span class="truncate">93년생 · 대기업 · 잘웃는</span>
                                 </div>
                                 <!-- Group 2 -->
                                 <div class="bg-white rounded-lg p-3 text-[0.75rem] font-medium text-orbe-text/80 flex items-center gap-3 shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-orbe-gray/50">
                                     <span class="bg-[#F5F5F5] text-[#666] px-2 py-1 rounded text-[0.7rem] font-bold whitespace-nowrap">남성 1</span> 
-                                    <span class="truncate">95년생 · 대기업 · 자기관리</span>
+                                    <span class="truncate">92년생 · 금융공기업 · 운동 좋아하는</span>
                                 </div>
                                 <div class="bg-white rounded-lg p-3 text-[0.75rem] font-medium text-orbe-text/80 flex items-center gap-3 shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-orbe-gray/50">
                                     <span class="bg-[#F5F5F5] text-[#666] px-2 py-1 rounded text-[0.7rem] font-bold whitespace-nowrap">남성 2</span> 
-                                    <span class="truncate">93년생 · 외국계기업 · 긍정적, 차분한</span>
+                                    <span class="truncate">91년생 · 중견기업 · 보조개</span>
                                 </div>
                                 <div class="bg-white rounded-lg p-3 text-[0.75rem] font-medium text-orbe-text/80 flex items-center gap-3 shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-orbe-gray/50">
                                     <span class="bg-[#F5F5F5] text-[#666] px-2 py-1 rounded text-[0.7rem] font-bold whitespace-nowrap">남성 3</span> 
-                                    <span class="truncate">88년생 · 법률사무소 · 유머러스한, 운동해요</span>
+                                    <span class="truncate">90년생 · 외국계 · 다정한</span>
                                 </div>
                                 <div class="bg-white rounded-lg p-3 text-[0.75rem] font-medium text-orbe-text/80 flex items-center gap-3 shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-orbe-gray/50">
                                     <span class="bg-[#F5F5F5] text-[#666] px-2 py-1 rounded text-[0.7rem] font-bold whitespace-nowrap">남성 4</span> 
-                                    <span class="truncate">93년생 · 외국계기업 · 두부상</span>
-                                </div>
-                                <div class="bg-white rounded-lg p-3 text-[0.75rem] font-medium text-orbe-text/80 flex items-center gap-3 shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-orbe-gray/50">
-                                    <span class="bg-[#F5F5F5] text-[#666] px-2 py-1 rounded text-[0.7rem] font-bold whitespace-nowrap">남성 5</span> 
-                                    <span class="truncate">95년생 · 대기업 · 운동해요, 차분한</span>
-                                </div>
-                                <div class="bg-white rounded-lg p-3 text-[0.75rem] font-medium text-orbe-text/80 flex items-center gap-3 shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-orbe-gray/50">
-                                    <span class="bg-[#F5F5F5] text-[#666] px-2 py-1 rounded text-[0.7rem] font-bold whitespace-nowrap">남성 6</span> 
-                                    <span class="truncate">90년생 · 대기업 · 밝은, 긍정적</span>
-                                </div>
-                                <div class="bg-white rounded-lg p-3 text-[0.75rem] font-medium text-orbe-text/80 flex items-center gap-3 shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-orbe-gray/50">
-                                    <span class="bg-[#F5F5F5] text-[#666] px-2 py-1 rounded text-[0.7rem] font-bold whitespace-nowrap">남성 7</span> 
-                                    <span class="truncate">89년생 · 사업가 · 외국어 유창</span>
-                                </div>
-                                <div class="bg-white rounded-lg p-3 text-[0.75rem] font-medium text-orbe-text/80 flex items-center gap-3 shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-orbe-gray/50">
-                                    <span class="bg-[#F5F5F5] text-[#666] px-2 py-1 rounded text-[0.7rem] font-bold whitespace-nowrap">남성 8</span> 
-                                    <span class="truncate">89년생 · 대기업 · 매너있는, 다정한</span>
-                                </div>
-                                <div class="bg-white rounded-lg p-3 text-[0.75rem] font-medium text-orbe-text/80 flex items-center gap-3 shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-orbe-gray/50">
-                                    <span class="bg-[#F5F5F5] text-[#666] px-2 py-1 rounded text-[0.7rem] font-bold whitespace-nowrap">남성 9</span> 
-                                    <span class="truncate">89년생 · 대기업 · 유쾌한</span>
-                                </div>
-                                <div class="bg-white rounded-lg p-3 text-[0.75rem] font-medium text-orbe-text/80 flex items-center gap-3 shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-orbe-gray/50">
-                                    <span class="bg-[#F5F5F5] text-[#666] px-2 py-1 rounded text-[0.7rem] font-bold whitespace-nowrap">남성 10</span> 
-                                    <span class="truncate">98년생 · 중견기업 · 매력있는</span>
+                                    <span class="truncate">93년생 · 대기업 · 자기관리, 섬세한</span>
                                 </div>
                                 <div class="bg-white rounded-lg p-3 text-[0.75rem] font-medium text-orbe-text/80 flex items-center gap-3 shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-orbe-gray/50">
                                     <span class="bg-[#F5F5F5] text-[#666] px-2 py-1 rounded text-[0.7rem] font-bold whitespace-nowrap">여성 1</span> 
-                                    <span class="truncate">97년생 · 공무원 · 에너지있는, 활발한</span>
+                                    <span class="truncate">94년생 · 강사 · 솔직한</span>
                                 </div>
                                 <div class="bg-white rounded-lg p-3 text-[0.75rem] font-medium text-orbe-text/80 flex items-center gap-3 shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-orbe-gray/50">
                                     <span class="bg-[#F5F5F5] text-[#666] px-2 py-1 rounded text-[0.7rem] font-bold whitespace-nowrap">여성 2</span> 
-                                    <span class="truncate">98년생 · 외국계기업 · 애교많은, 귀여운</span>
+                                    <span class="truncate">98년생 · 대기업 · 자기관리</span>
                                 </div>
                                 <div class="bg-white rounded-lg p-3 text-[0.75rem] font-medium text-orbe-text/80 flex items-center gap-3 shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-orbe-gray/50">
                                     <span class="bg-[#F5F5F5] text-[#666] px-2 py-1 rounded text-[0.7rem] font-bold whitespace-nowrap">여성 3</span> 
-                                    <span class="truncate">98년생 · 공기업 · 피부 하얀, 밝은 성격</span>
+                                    <span class="truncate">97년생 · 교육업 · 귀여운, 애교많은</span>
                                 </div>
                                 <div class="bg-white rounded-lg p-3 text-[0.75rem] font-medium text-orbe-text/80 flex items-center gap-3 shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-orbe-gray/50">
                                     <span class="bg-[#F5F5F5] text-[#666] px-2 py-1 rounded text-[0.7rem] font-bold whitespace-nowrap">여성 4</span> 
-                                    <span class="truncate">93년생 · 공무원 · 자기관리</span>
+                                    <span class="truncate">95년생 · 강사 · 자기관리, 운동 좋아하는</span>
                                 </div>
                                 <div class="bg-white rounded-lg p-3 text-[0.75rem] font-medium text-orbe-text/80 flex items-center gap-3 shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-orbe-gray/50">
                                     <span class="bg-[#F5F5F5] text-[#666] px-2 py-1 rounded text-[0.7rem] font-bold whitespace-nowrap">여성 5</span> 
-                                    <span class="truncate">94년생 · 의료계 · 자기관리, 밝은</span>
+                                    <span class="truncate">97년생 · 대기업 · 사랑스러운, 활발한</span>
                                 </div>
                                 <div class="bg-white rounded-lg p-3 text-[0.75rem] font-medium text-orbe-text/80 flex items-center gap-3 shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-orbe-gray/50">
                                     <span class="bg-[#F5F5F5] text-[#666] px-2 py-1 rounded text-[0.7rem] font-bold whitespace-nowrap">여성 6</span> 
-                                    <span class="truncate">97년생 · 대기업 · 잘 웃는</span>
-                                </div>
-                                <div class="bg-white rounded-lg p-3 text-[0.75rem] font-medium text-orbe-text/80 flex items-center gap-3 shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-orbe-gray/50">
-                                    <span class="bg-[#F5F5F5] text-[#666] px-2 py-1 rounded text-[0.7rem] font-bold whitespace-nowrap">여성 7</span> 
-                                    <span class="truncate">96년생 · 대기업 · 밝은</span>
-                                </div>
-                                <div class="bg-white rounded-lg p-3 text-[0.75rem] font-medium text-orbe-text/80 flex items-center gap-3 shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-orbe-gray/50">
-                                    <span class="bg-[#F5F5F5] text-[#666] px-2 py-1 rounded text-[0.7rem] font-bold whitespace-nowrap">여성 8</span> 
-                                    <span class="truncate">92년생 · 금융공기업 · 자기관리, 긍정적</span>
-                                </div>
-                                <div class="bg-white rounded-lg p-3 text-[0.75rem] font-medium text-orbe-text/80 flex items-center gap-3 shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-orbe-gray/50">
-                                    <span class="bg-[#F5F5F5] text-[#666] px-2 py-1 rounded text-[0.7rem] font-bold whitespace-nowrap">여성 9</span> 
-                                    <span class="truncate">97년생 · 대기업 · 밝은, 긍정적인</span>
-                                </div>
-                                <div class="bg-white rounded-lg p-3 text-[0.75rem] font-medium text-orbe-text/80 flex items-center gap-3 shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-orbe-gray/50">
-                                    <span class="bg-[#F5F5F5] text-[#666] px-2 py-1 rounded text-[0.7rem] font-bold whitespace-nowrap">여성 10</span> 
-                                    <span class="truncate">97년생 · 뷰티업계 · 차분한, 배려심있는</span>
+                                    <span class="truncate">93년생 · 대기업 · 잘웃는</span>
                                 </div>
                             </div>
                         </div>
@@ -572,7 +513,7 @@
                                     <span>남 93~99년생 / 여 94~02년생</span>
                                 </div>
                             </div>
-                            <p class="text-[0.75rem] font-light text-orbe-text/50 mt-3">* 12월 오픈 일정: 12/12(토), 12/13(일), 12/19(토), 12/20(일)</p>
+                            <p class="text-[0.75rem] font-light text-orbe-text/50 mt-3">* 12월 오픈 일정: 12/19(토), 12/27(일)</p>
                         </div>
                     </div>
 
@@ -676,7 +617,7 @@
                                     <div class="text-[#1C7ED6]">토</div>
                                 </div>
                                 
-                                <!-- 날짜 그리드 (12/12, 12/13, 12/19, 12/20 오픈) -->
+                                <!-- 날짜 그리드 (12/19, 12/27 오픈 / 12/6, 12/12, 12/13 마감) -->
                                 <div class="grid grid-cols-7 text-center text-[0.9rem] gap-y-3 font-bold">
                                     <div></div><div></div>
                                     <div class="text-[#D1D1D1] flex items-center justify-center h-10 font-medium">1</div>
@@ -697,17 +638,17 @@
                                     <div class="text-[#D1D1D1] flex items-center justify-center h-10 font-medium">10</div>
                                     <div class="text-[#D1D1D1] flex items-center justify-center h-10 font-medium">11</div>
                                     
-                                    <!-- 12 (토) 14:00 -->
-                                    <label class="flex items-center justify-center h-10 cursor-pointer">
-                                        <input type="radio" name="date" value="12월 12일(토)" data-type="sat-dating" class="peer sr-only" required>
-                                        <div class="w-10 h-10 rounded-full bg-[#FEF3C7] text-[#333333] hover:bg-orbe-gold/30 peer-checked:bg-orbe-gold peer-checked:text-white flex items-center justify-center transition-colors">12</div>
-                                    </label>
+                                    <!-- 12 (토) 마감 - 선택 불가 -->
+                                    <div class="relative flex flex-col items-center justify-center h-10 cursor-not-allowed select-none">
+                                        <span class="text-[#B5B5B5] line-through decoration-[#B5B5B5] leading-none">12</span>
+                                        <span class="text-[0.55rem] font-bold text-[#888888] leading-none mt-0.5">마감</span>
+                                    </div>
                                     
-                                    <!-- 13 (일) 14:00 -->
-                                    <label class="flex items-center justify-center h-10 cursor-pointer">
-                                        <input type="radio" name="date" value="12월 13일(일)" data-type="sun-dating" class="peer sr-only">
-                                        <div class="w-10 h-10 rounded-full bg-[#FEF3C7] text-[#E03131] hover:bg-orbe-gold/30 peer-checked:bg-orbe-gold peer-checked:text-white flex items-center justify-center transition-colors">13</div>
-                                    </label>
+                                    <!-- 13 (일) 마감 - 선택 불가 -->
+                                    <div class="relative flex flex-col items-center justify-center h-10 cursor-not-allowed select-none">
+                                        <span class="text-[#B5B5B5] line-through decoration-[#B5B5B5] leading-none">13</span>
+                                        <span class="text-[0.55rem] font-bold text-[#888888] leading-none mt-0.5">마감</span>
+                                    </div>
                                     
                                     <div class="text-[#D1D1D1] flex items-center justify-center h-10 font-medium">14</div>
                                     <div class="text-[#D1D1D1] flex items-center justify-center h-10 font-medium">15</div>
@@ -715,25 +656,26 @@
                                     <div class="text-[#D1D1D1] flex items-center justify-center h-10 font-medium">17</div>
                                     <div class="text-[#D1D1D1] flex items-center justify-center h-10 font-medium">18</div>
                                     
-                                    <!-- 19 (토) 14:00 -->
+                                    <!-- 19 (토) 14:00 오픈 -->
                                     <label class="flex items-center justify-center h-10 cursor-pointer">
-                                        <input type="radio" name="date" value="12월 19일(토)" data-type="sat-dating" class="peer sr-only">
+                                        <input type="radio" name="date" value="12월 19일(토)" data-type="sat-dating" class="peer sr-only" required>
                                         <div class="w-10 h-10 rounded-full bg-[#FEF3C7] text-[#333333] hover:bg-orbe-gold/30 peer-checked:bg-orbe-gold peer-checked:text-white flex items-center justify-center transition-colors">19</div>
                                     </label>
                                     
-                                    <!-- 20 (일) 14:00 -->
-                                    <label class="flex items-center justify-center h-10 cursor-pointer">
-                                        <input type="radio" name="date" value="12월 20일(일)" data-type="sun-dating" class="peer sr-only">
-                                        <div class="w-10 h-10 rounded-full bg-[#FEF3C7] text-[#E03131] hover:bg-orbe-gold/30 peer-checked:bg-orbe-gold peer-checked:text-white flex items-center justify-center transition-colors">20</div>
-                                    </label>
-                                    
+                                    <div class="text-[#D1D1D1] flex items-center justify-center h-10 font-medium">20</div>
                                     <div class="text-[#D1D1D1] flex items-center justify-center h-10 font-medium">21</div>
                                     <div class="text-[#D1D1D1] flex items-center justify-center h-10 font-medium">22</div>
                                     <div class="text-[#D1D1D1] flex items-center justify-center h-10 font-medium">23</div>
                                     <div class="text-[#D1D1D1] flex items-center justify-center h-10 font-medium">24</div>
                                     <div class="text-[#D1D1D1] flex items-center justify-center h-10 font-medium">25</div>
                                     <div class="text-[#D1D1D1] flex items-center justify-center h-10 font-medium">26</div>
-                                    <div class="text-[#D1D1D1] flex items-center justify-center h-10 font-medium">27</div>
+                                    
+                                    <!-- 27 (일) 14:00 오픈 -->
+                                    <label class="flex items-center justify-center h-10 cursor-pointer">
+                                        <input type="radio" name="date" value="12월 27일(일)" data-type="sun-dating" class="peer sr-only">
+                                        <div class="w-10 h-10 rounded-full bg-[#FEF3C7] text-[#E03131] hover:bg-orbe-gold/30 peer-checked:bg-orbe-gold peer-checked:text-white flex items-center justify-center transition-colors">27</div>
+                                    </label>
+                                    
                                     <div class="text-[#D1D1D1] flex items-center justify-center h-10 font-medium">28</div>
                                     <div class="text-[#D1D1D1] flex items-center justify-center h-10 font-medium">29</div>
                                     <div class="text-[#D1D1D1] flex items-center justify-center h-10 font-medium">30</div>
