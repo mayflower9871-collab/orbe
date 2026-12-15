@@ -272,6 +272,24 @@
                     </div>
                     <div class="w-full h-[1px] bg-orbe-gray/70"></div>
 
+                    <!-- 12월 20일(일) 14시 소개팅 - 모집 마감 -->
+                    <div>
+                        <div class="flex items-center gap-2">
+                            <h4 class="text-[1rem] font-bold text-orbe-text/45 line-through decoration-orbe-text/30">12월 20일(일) 14시 소개팅</h4>
+                            <span class="bg-[#2B2927] text-white text-[0.65rem] px-2 py-0.5 rounded font-bold">모집 마감</span>
+                        </div>
+                    </div>
+                    <div class="w-full h-[1px] bg-orbe-gray/70"></div>
+
+                    <!-- 12월 26일(토) 14시 소개팅 - 모집 마감 -->
+                    <div>
+                        <div class="flex items-center gap-2">
+                            <h4 class="text-[1rem] font-bold text-orbe-text/45 line-through decoration-orbe-text/30">12월 26일(토) 14시 소개팅</h4>
+                            <span class="bg-[#2B2927] text-white text-[0.65rem] px-2 py-0.5 rounded font-bold">모집 마감</span>
+                        </div>
+                    </div>
+                    <div class="w-full h-[1px] bg-orbe-gray/70"></div>
+
                     <!-- 12월 27일(일) 14시 소개팅 -->
                     <div>
                         <div class="flex items-center gap-2 mb-1.5">
@@ -513,7 +531,7 @@
                                     <span>남 93~99년생 / 여 94~02년생</span>
                                 </div>
                             </div>
-                            <p class="text-[0.75rem] font-light text-orbe-text/50 mt-3">* 12월 오픈 일정: 12/19(토), 12/27(일)</p>
+                            <p class="text-[0.75rem] font-light text-orbe-text/50 mt-3">* 12월 일정: 12/19(토), 12/20(일·마감), 12/26(토·마감), 12/27(일)</p>
                         </div>
                     </div>
 
@@ -617,7 +635,7 @@
                                     <div class="text-[#1C7ED6]">토</div>
                                 </div>
                                 
-                                <!-- 날짜 그리드 (12/19, 12/27 오픈 / 12/6, 12/12, 12/13 마감) -->
+                                <!-- 날짜 그리드 (12/19, 12/27 오픈 / 12/20, 12/26 클릭 가능·마감 / 12/6, 12/12, 12/13 마감) -->
                                 <div class="grid grid-cols-7 text-center text-[0.9rem] gap-y-3 font-bold">
                                     <div></div><div></div>
                                     <div class="text-[#D1D1D1] flex items-center justify-center h-10 font-medium">1</div>
@@ -662,13 +680,29 @@
                                         <div class="w-10 h-10 rounded-full bg-[#FEF3C7] text-[#333333] hover:bg-orbe-gold/30 peer-checked:bg-orbe-gold peer-checked:text-white flex items-center justify-center transition-colors">19</div>
                                     </label>
                                     
-                                    <div class="text-[#D1D1D1] flex items-center justify-center h-10 font-medium">20</div>
+                                    <!-- 20 (일) 클릭 가능 · 마감 -->
+                                    <label class="flex items-center justify-center h-10 cursor-pointer">
+                                        <input type="radio" name="date" value="12월 20일(일)" data-type="sun-dating-closed" class="peer sr-only">
+                                        <div class="w-10 h-10 rounded-full bg-[#EFEFEF] text-[#777777] hover:bg-[#E2E2E2] peer-checked:bg-[#2B2927] peer-checked:text-white flex flex-col items-center justify-center transition-colors">
+                                            <span class="text-[0.8rem] leading-none">20</span>
+                                            <span class="text-[0.5rem] font-bold leading-none mt-0.5 opacity-80">마감</span>
+                                        </div>
+                                    </label>
+                                    
                                     <div class="text-[#D1D1D1] flex items-center justify-center h-10 font-medium">21</div>
                                     <div class="text-[#D1D1D1] flex items-center justify-center h-10 font-medium">22</div>
                                     <div class="text-[#D1D1D1] flex items-center justify-center h-10 font-medium">23</div>
                                     <div class="text-[#D1D1D1] flex items-center justify-center h-10 font-medium">24</div>
                                     <div class="text-[#D1D1D1] flex items-center justify-center h-10 font-medium">25</div>
-                                    <div class="text-[#D1D1D1] flex items-center justify-center h-10 font-medium">26</div>
+                                    
+                                    <!-- 26 (토) 클릭 가능 · 마감 -->
+                                    <label class="flex items-center justify-center h-10 cursor-pointer">
+                                        <input type="radio" name="date" value="12월 26일(토)" data-type="sat-dating-closed" class="peer sr-only">
+                                        <div class="w-10 h-10 rounded-full bg-[#EFEFEF] text-[#777777] hover:bg-[#E2E2E2] peer-checked:bg-[#2B2927] peer-checked:text-white flex flex-col items-center justify-center transition-colors">
+                                            <span class="text-[0.8rem] leading-none">26</span>
+                                            <span class="text-[0.5rem] font-bold leading-none mt-0.5 opacity-80">마감</span>
+                                        </div>
+                                    </label>
                                     
                                     <!-- 27 (일) 14:00 오픈 -->
                                     <label class="flex items-center justify-center h-10 cursor-pointer">
@@ -953,20 +987,38 @@
             }, 300);
         }
 
-        // 4. Calendar Date <-> Session Dynamic Render Logic (토/일 연령대별 소개팅)
+        // 4. Calendar Date <-> Session Dynamic Render Logic (토/일 연령대별 소개팅 & 마감 회차 처리)
         const sessionOptionsByType = {
             'sat-dating': [
                 {
                     label: '소개팅 14시 (14:00 ~ 16:00)',
                     value: '소개팅 14시 (14:00~16:00)',
-                    age: '남 90~97년생 / 여 92~98년생'
+                    age: '남 90~97년생 / 여 92~98년생',
+                    closed: false
+                }
+            ],
+            'sat-dating-closed': [
+                {
+                    label: '소개팅 14시 (14:00 ~ 16:00)',
+                    value: '소개팅 14시 (14:00~16:00)',
+                    age: '남 90~97년생 / 여 92~98년생',
+                    closed: true
                 }
             ],
             'sun-dating': [
                 {
                     label: '소개팅 14시 (14:00 ~ 16:00)',
                     value: '소개팅 14시 (14:00~16:00)',
-                    age: '남 93~99년생 / 여 94~02년생'
+                    age: '남 93~99년생 / 여 94~02년생',
+                    closed: false
+                }
+            ],
+            'sun-dating-closed': [
+                {
+                    label: '소개팅 14시 (14:00 ~ 16:00)',
+                    value: '소개팅 14시 (14:00~16:00)',
+                    age: '남 93~99년생 / 여 94~02년생',
+                    closed: true
                 }
             ]
         };
@@ -987,25 +1039,46 @@
                 return;
             }
 
-            sessionContainer.innerHTML = options.map((opt, idx) => `
-                <label class="cursor-pointer block relative">
-                    <input type="radio" name="session" value="${opt.value}" class="sr-only" ${idx === 0 ? 'checked' : ''} required>
-                    <div class="session-card is-dating flex items-center justify-between gap-2 p-4 rounded-[16px] border border-orbe-gray bg-[#FAF9F6] transition-colors">
-                        <div class="min-w-0">
-                            <p class="text-[0.95rem] font-bold text-orbe-text mb-1 flex items-center gap-1.5 flex-nowrap">
-                                <span class="inline-block text-[0.65rem] font-bold text-[#9A7432] bg-[#F5ECD7] px-2 py-0.5 rounded whitespace-nowrap shrink-0">소개팅</span>
-                                <span class="whitespace-nowrap">${opt.label}</span>
-                            </p>
-                            <p class="text-[0.78rem] text-orbe-gold font-semibold mb-1">${opt.age}</p>
-                            <p class="text-[0.82rem] text-[#666666] font-medium">남 34,000원 / 여 30,400원</p>
-                            <p class="text-[0.72rem] text-[#999999] line-through mt-0.5">남 40,000원 / 여 38,000원</p>
+            sessionContainer.innerHTML = options.map((opt, idx) => {
+                if (opt.closed) {
+                    return `
+                        <div class="block relative cursor-not-allowed select-none">
+                            <input type="radio" name="session" value="${opt.value}" class="sr-only" disabled>
+                            <div class="session-card flex items-center justify-between gap-2 p-4 rounded-[16px] border border-[#E5E5E5] bg-[#F5F5F5] opacity-75">
+                                <div class="min-w-0">
+                                    <p class="text-[0.95rem] font-bold text-[#888888] mb-1 flex items-center gap-1.5 flex-nowrap">
+                                        <span class="inline-block text-[0.65rem] font-bold text-white bg-[#2B2927] px-2 py-0.5 rounded whitespace-nowrap shrink-0">모집 마감</span>
+                                        <span class="whitespace-nowrap line-through decoration-[#999999]">${opt.label}</span>
+                                    </p>
+                                    <p class="text-[0.78rem] text-[#999999] font-medium">${opt.age}</p>
+                                    <p class="text-[0.75rem] text-[#E03131] font-medium mt-1.5">※ 모집이 마감된 회차입니다. 다른 날짜를 선택해 주세요.</p>
+                                </div>
+                                <div class="w-6 h-6 rounded-full border border-[#DCDCDC] bg-[#EEEEEE] shrink-0"></div>
+                            </div>
                         </div>
-                        <div class="radio-outer w-6 h-6 rounded-full border border-orbe-gray bg-white relative transition-colors shrink-0">
-                            <div class="radio-inner absolute inset-[4px] rounded-full opacity-0 transition-opacity"></div>
+                    `;
+                }
+
+                return `
+                    <label class="cursor-pointer block relative">
+                        <input type="radio" name="session" value="${opt.value}" class="sr-only" ${idx === 0 ? 'checked' : ''} required>
+                        <div class="session-card is-dating flex items-center justify-between gap-2 p-4 rounded-[16px] border border-orbe-gray bg-[#FAF9F6] transition-colors">
+                            <div class="min-w-0">
+                                <p class="text-[0.95rem] font-bold text-orbe-text mb-1 flex items-center gap-1.5 flex-nowrap">
+                                    <span class="inline-block text-[0.65rem] font-bold text-[#9A7432] bg-[#F5ECD7] px-2 py-0.5 rounded whitespace-nowrap shrink-0">소개팅</span>
+                                    <span class="whitespace-nowrap">${opt.label}</span>
+                                </p>
+                                <p class="text-[0.78rem] text-orbe-gold font-semibold mb-1">${opt.age}</p>
+                                <p class="text-[0.82rem] text-[#666666] font-medium">남 34,000원 / 여 30,400원</p>
+                                <p class="text-[0.72rem] text-[#999999] line-through mt-0.5">남 40,000원 / 여 38,000원</p>
+                            </div>
+                            <div class="radio-outer w-6 h-6 rounded-full border border-orbe-gray bg-white relative transition-colors shrink-0">
+                                <div class="radio-inner absolute inset-[4px] rounded-full opacity-0 transition-opacity"></div>
+                            </div>
                         </div>
-                    </div>
-                </label>
-            `).join('');
+                    </label>
+                `;
+            }).join('');
         }
 
         dateRadios.forEach(radio => {
@@ -1057,6 +1130,13 @@
 
         form.addEventListener('submit', e => {
             e.preventDefault(); 
+
+            // 마감 회차 또는 회차 미선택 시 제출 차단
+            const selectedSession = document.querySelector('input[name="session"]:checked:not(:disabled)');
+            if (!selectedSession) {
+                alert('모집이 마감된 일정이거나 회차가 선택되지 않았습니다. 신청 가능한 다른 날짜를 선택해 주세요.');
+                return;
+            }
             
             submitBtn.innerHTML = '신청 처리 중... ⏳';
             submitBtn.disabled = true;
