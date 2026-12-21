@@ -537,9 +537,9 @@
                             <p class="text-[0.8rem] text-orbe-gold font-arial tracking-wider mb-2 font-bold">PRICE</p>
                             
                             <div class="flex items-baseline gap-1.5 mb-0.5 flex-wrap">
-                                <span class="text-[1.45rem] font-bold text-[#333333] tracking-tight">남 34,000원</span>
+                                <span class="text-[1.45rem] font-bold text-[#333333] tracking-tight">남 32,000원</span>
                                 <span class="text-[1.1rem] font-medium text-[#666666]">/</span>
-                                <span class="text-[1.45rem] font-bold text-[#333333] tracking-tight">여 30,400원</span>
+                                <span class="text-[1.45rem] font-bold text-[#333333] tracking-tight">여 28,000원</span>
                             </div>
                             <p class="text-[0.85rem] text-[#999999] line-through decoration-[#999999]">남 40,000원 / 여 38,000원</p>
                             
@@ -884,7 +884,7 @@
                     </button>
                 </div>
                 <p class="text-[0.9rem] text-[#AAAAAA] mb-4">예금주: 차연지</p>
-                <p class="text-[1.65rem] font-bold text-white" id="final-price-display">34,000원</p>
+                <p class="text-[1.65rem] font-bold text-white" id="final-price-display">32,000원</p>
             </div>
 
             <button type="button" onclick="closePaymentModal()" class="w-full py-4 bg-[#333333] text-white font-bold rounded-xl shadow-md hover:bg-[#444] transition-colors">입금 완료했습니다</button>
@@ -1028,7 +1028,7 @@
                                     <span class="whitespace-nowrap">${opt.label}</span>
                                 </p>
                                 <p class="text-[0.78rem] text-orbe-gold font-semibold mb-1">${opt.age}</p>
-                                <p class="text-[0.82rem] text-[#666666] font-medium">남 34,000원 / 여 30,400원</p>
+                                <p class="text-[0.82rem] text-[#666666] font-medium">남 32,000원 / 여 28,000원</p>
                                 <p class="text-[0.72rem] text-[#999999] line-through mt-0.5">남 40,000원 / 여 38,000원</p>
                             </div>
                             <div class="radio-outer w-6 h-6 rounded-full border border-orbe-gray bg-white relative transition-colors shrink-0">
@@ -1050,7 +1050,7 @@
         function getCalculatedPrice() {
             const selectedGender = document.querySelector('input[name="gender"]:checked');
             const isFemale = selectedGender && selectedGender.value === '여성';
-            return isFemale ? "30,400" : "34,000";
+            return isFemale ? "28,000" : "32,000";
         }
 
         // 6. Payment Modal Logic & Copy Function
